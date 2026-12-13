@@ -66,14 +66,6 @@
 
 ---
 
-
-### Hacktoberfest
-<p align="center">
-  <a href="https://holopin.io/@prabhav1437">
-    <img src="https://holopin.me/prabhav1437" alt="Holopin badges of @prabhav1437" />
-  </a>
-</p>
-
 ### Connect With Me
 
 <p align="center">
