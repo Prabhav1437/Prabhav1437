@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Prabhav</h1>
 
-<img src = "https://i.pinimg.com/originals/6f/86/c6/6f86c6c9fb203e3bd8e81861819f4cb5.gif" width = 1000 />
+<img src="./assets/mount-fuji-sakura.gif" width="1000" alt="Pixelated Mount Fuji with falling sakura leaves" />
 
 ---
 
@@ -53,7 +53,7 @@
 ### My GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Prabhav1437" height="180px"/>
+  <img src="./assets/github-stats.svg" height="200px"/>
 </p>
 
 ---
